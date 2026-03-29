@@ -1,0 +1,7 @@
+Changes
+lib/App/DropThe.pm
+LICENSE
+Makefile.PL
+MANIFEST
+README.md
+t/00-load.t
